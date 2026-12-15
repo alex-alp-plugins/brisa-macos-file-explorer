@@ -36,7 +36,7 @@ Disable Brisa and reopen Explorer to undo the changes. For troubleshooting, enab
 
 ## Credits and license
 
-Brisa theme and integration by **Alex Lopez Perez** ([@alex-alp-plugins](https://github.com/alex-alp-plugins)), with AI-assisted development.
+Brisa theme and integration by **Alex Lopez Perez** ([@alex-alp-plugins](https://github.com/alex-alp-plugins)).
 
 Derived from [Windows 11 File Explorer Styler](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/windows-11-file-explorer-styler.wh.cpp) 1.7.2 by [m417z](https://github.com/m417z) and contributors. Brisa replaces the theme catalog, integrates Finder-inspired controls and browsing layouts, adds diagnostics, and removes the upstream statistics timer. The styling engine and its attribution are retained.
 
