@@ -6,6 +6,10 @@ Brisa is an experimental Windhawk mod that brings a Finder-inspired browsing exp
 
 **Version:** 1.1.0.3 (beta 3) · **Platform:** Windows 11 x64, modern File Explorer · **License:** GPL-3.0-only
 
+## Screenshot
+
+![Brisa Columns view in dark mode](assets/brisa-columns-dark.webp)
+
 ## Features
 
 - macOS-inspired traffic-light window controls, neutral tabs, rounded address and search fields, and classic blue folder icons.
