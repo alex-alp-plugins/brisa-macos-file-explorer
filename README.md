@@ -4,7 +4,9 @@
 
 Brisa is an experimental Windhawk mod that brings a Finder-inspired browsing experience to the native Windows 11 File Explorer. It is not a separate file manager.
 
-**Version:** 1.1.0.3 (beta 3) · **Platform:** Windows 11 x64, modern File Explorer · **License:** GPL-3.0-only
+**Main source:** 1.1.0.3 (beta 3) · **Platform:** Windows 11 x64, modern File Explorer · **License:** GPL-3.0-only
+
+> **Review candidate:** 1.1.0.4 (beta 4) is available on the [submission branch](https://github.com/alex-alp-plugins/brisa-macos-file-explorer/tree/brisa-windhawk-submission) and in [Windhawk PR #8808](https://github.com/ramensoftware/windhawk-mods/pull/8808). See the [review response and verification status](docs/beta-4-review.md). The candidate has passed source-level and portable tests; it still needs Windows/Windhawk compilation and runtime verification. The main source remains beta 3 as a fallback.
 
 ## Screenshot
 
